@@ -1,0 +1,22 @@
+# .mr-meta.yaml — Métadonnées d'une Merge Request de l'atelier
+# Placer ce fichier à la racine de chaque branche mr/NN-*
+# Le script extract-patches.py le lit pour générer le catalogue.
+
+mr_id: MR01                             # Identifiant unique (MR01, MR02, ...)
+title: "[Feature] Dashboard analytics"  # Titre affiché dans GitLab
+description: >-                          # Description de la MR
+  Ajoute un dashboard avec graphiques
+  des ventes (Chart.js).
+
+business_points: 10                     # Points métier (0 si MR DevOps pure)
+devops_points: 0                        # Points DevOps (0 si MR feature pure)
+
+# vulnerability: null                   # Pas de vulnérabilité dans cette MR
+vulnerability: null                     # ou "SAST-SQLi", "SECRET", "SCA", "CONTAINER"
+
+# Types de vulnérabilités disponibles :
+#   null            → Pas de vulnérabilité
+#   SAST-SQLi       → Injection SQL détectable par SAST
+#   SECRET          → Secret hardcodé détectable par Secret Detection
+#   SCA             → Dépendance vulnérable détectable par Dependency Scanning
+#   CONTAINER       → Image Docker vulnérable détectable par Container Scanning
